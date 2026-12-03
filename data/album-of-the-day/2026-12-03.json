@@ -1,0 +1,35 @@
+{
+  "artist": "The Beatles",
+  "title": "Let It Be",
+  "year": "1970",
+  "curatedLists": [
+    "rolling-stone-the-500-greatest-albums-of-all-time-all-editions"
+  ],
+  "genres": [
+    "beat music",
+    "blues",
+    "blues rock",
+    "merseybeat",
+    "pop",
+    "pop rock",
+    "rock"
+  ],
+  "description": "Let It Be is the twelfth and final studio album by the English rock band the Beatles. It was released on 8 May 1970, nearly a month after the official announcement of the group's public break-up, in tandem with the documentary of the same name. Concerned about recent friction within the band, Paul McCartney had conceived the project as a deliberate attempt to return to the band's rock 'n' roll roots. Its rehearsals started at Twickenham Film Studios on 2 January 1969 as part of a planned television documentary showcasing the Beatles' return to live performance.",
+  "coverArt": "https://coverartarchive.org/release/23f4c1d1-fd0e-3d56-ad43-4672e462e9fb/1229658004.jpg",
+  "mbid": "bff544a7-56e0-3ed6-9e0f-3b676cca9111",
+  "externalLinks": {
+    "wikidata": "https://www.wikidata.org/wiki/Q199585",
+    "wikipedia": "https://en.wikipedia.org/wiki/Let_It_Be_(album)",
+    "discogs": "https://www.discogs.com/master/24212",
+    "rateyourmusic": "https://rateyourmusic.com/release/album/the_beatles/let_it_be/"
+  },
+  "streamingLinks": {
+    "spotify": "https://open.spotify.com/search/The%20Beatles%20Let%20It%20Be",
+    "appleMusic": "https://music.apple.com/us/search?term=The%20Beatles%20Let%20It%20Be",
+    "youtube": "https://www.youtube.com/results?search_query=The%20Beatles%20Let%20It%20Be",
+    "youtubeMusic": "https://music.youtube.com/search?q=The%20Beatles%20Let%20It%20Be",
+    "amazonMusic": "https://music.amazon.com/search/The%20Beatles%20Let%20It%20Be",
+    "tidal": "https://tidal.com/search?q=The%20Beatles%20Let%20It%20Be",
+    "deezer": "https://www.deezer.com/search/The%20Beatles%20Let%20It%20Be"
+  }
+}
