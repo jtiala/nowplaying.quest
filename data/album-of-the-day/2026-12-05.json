@@ -1,0 +1,28 @@
+{
+  "artist": "U2",
+  "title": "War",
+  "year": "1983",
+  "curatedLists": [
+    "1001-albums-you-must-hear-before-you-die-all-editions",
+    "rolling-stone-the-500-greatest-albums-of-all-time-all-editions"
+  ],
+  "genres": [],
+  "description": null,
+  "coverArt": "https://coverartarchive.org/release/3583fbc9-a597-35d3-a415-6bd0cfa34acc/1920414273.jpg",
+  "mbid": "c6b36664-7e60-3b3e-a24d-d096c67a11e9",
+  "externalLinks": {
+    "wikidata": null,
+    "wikipedia": null,
+    "discogs": null,
+    "rateyourmusic": null
+  },
+  "streamingLinks": {
+    "spotify": "https://open.spotify.com/search/U2%20War",
+    "appleMusic": "https://music.apple.com/us/search?term=U2%20War",
+    "youtube": "https://www.youtube.com/results?search_query=U2%20War",
+    "youtubeMusic": "https://music.youtube.com/search?q=U2%20War",
+    "amazonMusic": "https://music.amazon.com/search/U2%20War",
+    "tidal": "https://tidal.com/search?q=U2%20War",
+    "deezer": "https://www.deezer.com/search/U2%20War"
+  }
+}
