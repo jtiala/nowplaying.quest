@@ -1,0 +1,27 @@
+{
+  "artist": "Tyler, The Creator",
+  "title": "Igor",
+  "year": "2019",
+  "curatedLists": [
+    "pitchfork-200-best-albums-of-the-last-25-years"
+  ],
+  "genres": [],
+  "description": null,
+  "coverArt": "https://coverartarchive.org/release/4603cee3-ece6-435c-b0b7-7d9eb1842d36/23182237048.jpg",
+  "mbid": "0f1b9e07-b38b-4bba-9794-55e0924d7177",
+  "externalLinks": {
+    "wikidata": null,
+    "wikipedia": null,
+    "discogs": null,
+    "rateyourmusic": null
+  },
+  "streamingLinks": {
+    "spotify": "https://open.spotify.com/search/Tyler%20The%20Creator%20Igor",
+    "appleMusic": "https://music.apple.com/us/search?term=Tyler%20The%20Creator%20Igor",
+    "youtube": "https://www.youtube.com/results?search_query=Tyler%20The%20Creator%20Igor",
+    "youtubeMusic": "https://music.youtube.com/search?q=Tyler%20The%20Creator%20Igor",
+    "amazonMusic": "https://music.amazon.com/search/Tyler%20The%20Creator%20Igor",
+    "tidal": "https://tidal.com/search?q=Tyler%20The%20Creator%20Igor",
+    "deezer": "https://www.deezer.com/search/Tyler%20The%20Creator%20Igor"
+  }
+}
