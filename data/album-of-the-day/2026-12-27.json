@@ -1,0 +1,28 @@
+{
+  "artist": "Willie Nelson",
+  "title": "Stardust",
+  "year": "1978",
+  "curatedLists": [
+    "1001-albums-you-must-hear-before-you-die-all-editions",
+    "rolling-stone-the-500-greatest-albums-of-all-time-all-editions"
+  ],
+  "genres": [],
+  "description": null,
+  "coverArt": "https://coverartarchive.org/release/524901a6-e661-4281-8856-1c2807a917d8/37858708532.jpg",
+  "mbid": "196bb5cd-d3bf-3da8-9a6c-25c6212bda05",
+  "externalLinks": {
+    "wikidata": null,
+    "wikipedia": null,
+    "discogs": null,
+    "rateyourmusic": null
+  },
+  "streamingLinks": {
+    "spotify": "https://open.spotify.com/search/Willie%20Nelson%20Stardust",
+    "appleMusic": "https://music.apple.com/us/search?term=Willie%20Nelson%20Stardust",
+    "youtube": "https://www.youtube.com/results?search_query=Willie%20Nelson%20Stardust",
+    "youtubeMusic": "https://music.youtube.com/search?q=Willie%20Nelson%20Stardust",
+    "amazonMusic": "https://music.amazon.com/search/Willie%20Nelson%20Stardust",
+    "tidal": "https://tidal.com/search?q=Willie%20Nelson%20Stardust",
+    "deezer": "https://www.deezer.com/search/Willie%20Nelson%20Stardust"
+  }
+}
