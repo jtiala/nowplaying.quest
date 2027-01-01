@@ -1,0 +1,27 @@
+{
+  "artist": "Tom Petty",
+  "title": "Wildflowers",
+  "year": "1994",
+  "curatedLists": [
+    "rolling-stone-the-500-greatest-albums-of-all-time-all-editions"
+  ],
+  "genres": [],
+  "description": null,
+  "coverArt": "https://coverartarchive.org/release/4b5e44fd-018b-4fc7-9729-c9d9b011e459/5409931838.jpg",
+  "mbid": "80a0451a-d135-3517-96e4-3629dc4f66b9",
+  "externalLinks": {
+    "wikidata": null,
+    "wikipedia": null,
+    "discogs": null,
+    "rateyourmusic": null
+  },
+  "streamingLinks": {
+    "spotify": "https://open.spotify.com/search/Tom%20Petty%20Wildflowers",
+    "appleMusic": "https://music.apple.com/us/search?term=Tom%20Petty%20Wildflowers",
+    "youtube": "https://www.youtube.com/results?search_query=Tom%20Petty%20Wildflowers",
+    "youtubeMusic": "https://music.youtube.com/search?q=Tom%20Petty%20Wildflowers",
+    "amazonMusic": "https://music.amazon.com/search/Tom%20Petty%20Wildflowers",
+    "tidal": "https://tidal.com/search?q=Tom%20Petty%20Wildflowers",
+    "deezer": "https://www.deezer.com/search/Tom%20Petty%20Wildflowers"
+  }
+}
